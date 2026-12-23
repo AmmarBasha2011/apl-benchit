@@ -1,0 +1,20 @@
+{
+  "name": "benchit",
+  "package": "bench-it",
+  "version": "1.0.0",
+  "title": "مكتبة benchit للغة APL",
+  "description": "مكتبة benchit للغة APL. كلمات عربية للغة APL تلف حزمة benchit.",
+  "entry": "benchit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bench-it"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "benchit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-benchit"
+}
